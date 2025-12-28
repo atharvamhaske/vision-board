@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+.draggable-element {
+  touch-action: none;
+  user-select: none;
+}
+
+.resize-handle {
+  width: 12px;
+  height: 12px;
+  background: white;
+  border: 2px solid #ec4899;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+}
+
+.resize-handle.se {
+  bottom: -6px;
+  right: -6px;
+  cursor: se-resize;
+}
+
+.resize-handle.sw {
+  bottom: -6px;
+  left: -6px;
+  cursor: sw-resize;
+}
+
+.resize-handle.ne {
+  top: -6px;
+  right: -6px;
+  cursor: ne-resize;
+}
+
+.resize-handle.nw {
+  top: -6px;
+  left: -6px;
+  cursor: nw-resize;
+}
+
+.rotate-handle {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border-radius: 50%;
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+}
+
+.board-pattern {
+  background-image: 
+    radial-gradient(circle, #f9a8d4 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.cute-shadow {
+  box-shadow: 0 4px 20px rgba(236, 72, 153, 0.15);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+}
